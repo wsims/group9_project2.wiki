@@ -1,0 +1,1 @@
+The layout of our battleship game will consist of two grids with the players board on the left and the computer's board on the right.
