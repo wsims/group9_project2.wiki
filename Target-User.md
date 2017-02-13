@@ -1,1 +1,0 @@
-Our target user will be someone who is familiar with how to play battleship, but they are not experts with technology. 
