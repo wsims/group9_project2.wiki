@@ -1,1 +1,0 @@
-The target platform for our battleship game is a desktop or laptop computer. We will design the game for the average screen resolution of 16:9 and chrome will be the preferred browser. The input method will be a keyboard and mouse or trackpad. 
